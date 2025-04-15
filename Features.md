@@ -1,6 +1,6 @@
 ## Current features (as of 2025/04/08)
 * Code color highlighting
-* Code completion (only parser grammar)
+* Code completion (only grammar keywords)
 
 ## Confirmed clients
 * VS Code
